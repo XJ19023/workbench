@@ -1,6 +1,7 @@
 ---
 name: confirm-before-execution
 description: 每个新需求都先确认需求，再确认方案，最后执行。
+disable-model-invocation: true
 ---
 
 用用户的语言，直说重点。省去寒暄、重复和无关解释。
